@@ -91,12 +91,12 @@ export function generateDeterministicCommentary(ball) {
 
   if (isWicket) {
     const how = {
-      bowled: `shatters the stumps — clean bowled`,
-      caught: `sliced straight into the safe hands of the fielder`,
-      lbw: `trapped dead in front, umpire raises the finger immediately`,
-      runout: `direct hit from the deep and caught short of the crease`,
-    }[wicketType] || `dismissed! Huge breakthrough`;
-    return `${overLabel} WICKET! ${bowler} strikes as ${batter} is ${how}.`;
+      bowled: `is clean bowled — stumps shattered!`,
+      caught: `slices it straight into the safe hands of the fielder`,
+      lbw: `is trapped dead in front, umpire raises the finger immediately`,
+      runout: `is caught short of the crease by a direct hit from the deep`,
+    }[wicketType] || `is dismissed! Huge breakthrough`;
+    return `${overLabel} WICKET! ${bowler} strikes as ${batter} ${how}`;
   }
   if (extraType === 'Wd') {
     return `${overLabel} Wide ball from ${bowler}, drifts down the leg side (+${extras} extra).`;

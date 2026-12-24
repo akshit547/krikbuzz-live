@@ -15,7 +15,7 @@ export function WicketToast({ event, onDismiss }) {
         type="button"
         onClick={onDismiss}
         aria-label="Dismiss wicket alert"
-        style={{ background: 'transparent', border: 'none', color: '#ffffff', cursor: 'pointer', padding: 2 }}
+        style={{ background: 'transparent', border: 'none', color: 'var(--text-primary)', cursor: 'pointer', padding: 2 }}
       >
         <X size={16} />
       </button>

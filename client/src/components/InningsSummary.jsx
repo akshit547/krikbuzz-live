@@ -9,7 +9,7 @@ export function InningsSummary({ summaries }) {
       {summaries.map((sum) => (
         <article key={`${sum.cycle}-${sum.innings}`} className="summary-card">
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8, flexWrap: 'wrap' }}>
-            <h2 className="card-title" style={{ color: '#a7f3d0' }}>
+            <h2 className="card-title" style={{ color: 'var(--text-primary)' }}>
               <Trophy size={15} />
               {sum.title}
             </h2>
